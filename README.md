@@ -24,6 +24,10 @@ start index.html           # Windows
 python -m http.server 8000
 ```
 
+### Hosted vs standalone
+
+The page was built as a Claude artifact. When it is hosted on claude.ai, it uses the artifact database (`claude.use("db")`) to keep pooled answer picks and saved progress. Run standalone, that call fails safely: everything else works, but picks and progress are not shared or kept between visits.
+
 ## Project structure
 
 ```
